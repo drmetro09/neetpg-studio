@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEET PG Studio — MBBS PDF Reader, MCQ &amp; IBQ Study App</title>
+  <meta name="description" content="NEET PG Studio is an offline-first medical textbook PDF reader with Xodo-style annotations, spaced repetition, and optional BYOK AI MCQ/IBQ generation." />
+  <style>
+    :root {
+      --bg: #f4f7fc;
+      --surface: #ffffff;
+      --line: #dee6f1;
+      --ink: #0f172a;
+      --muted: #55657d;
+      --brand: #0d847a;
+      --brand-soft: #e2f7f4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090f1c;
+        --surface: #10192b;
+        --line: #243450;
+        --ink: #ecf2fa;
+        --muted: #94a6c0;
+        --brand: #2dd4bf;
+        --brand-soft: #10383c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 40px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .icon {
+      width: 44px; height: 44px; border-radius: 13px; display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #14b8a6 0%, #06b6d4 50%, #2563eb 100%);
+      box-shadow: 0 8px 20px rgba(6, 182, 212, .24);
+    }
+    .wordmark { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+    .pill {
+      display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px;
+      background: linear-gradient(90deg, #0d9488 0%, #06b6d4 100%);
+      color: #fff; font-size: 13.5px; letter-spacing: 0.05em; font-weight: 800;
+    }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; margin-left: 18px; }
+    nav a:hover { color: var(--brand); }
+    .hero {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 24px;
+      padding: 36px 28px; box-shadow: 0 12px 32px rgba(15, 23, 42, .06);
+    }
+    h1 { margin: 0 0 12px; font-size: clamp(26px, 5vw, 36px); line-height: 1.2; letter-spacing: -0.025em; }
+    .lead { color: var(--muted); font-size: 16px; margin: 0 0 24px; max-width: 640px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand); font-size: 12px; font-weight: 700; margin-bottom: 12px; }
+    footer {
+      margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 13px; color: var(--muted);
+    }
+    footer a { color: var(--brand); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <path d="M5.5 10.2C5.5 9.2 6.3 8.4 7.3 8.5C10.5 8.8 13.7 9.7 16 11.1C18.3 9.7 21.5 8.8 24.7 8.5C25.7 8.4 26.5 9.2 26.5 10.2V21.1C26.5 22 25.8 22.8 24.9 22.9C21.8 23.2 18.6 24 16 25.4C13.4 24 10.2 23.2 7.1 22.9C6.2 22.8 5.5 22 5.5 21.1V10.2Z" fill="rgba(255,255,255,0.16)" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M7.6 16.5H11.3L13.1 13.2L15.6 20.4L18.1 12.2L20.1 17.8L21.3 16.5H24.4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="wordmark">NEET PG <span class="pill">STUDIO</span></span>
+      </a>
+      <nav>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="tag">Personal Medical Study Tool · Local-First</span>
+      <h1>Read your MBBS textbooks, annotate cleanly, and revise with grounded MCQs.</h1>
+      <p class="lead">
+        <strong>NEET PG Studio</strong> is an offline-first educational PDF reader and spaced-repetition MCQ study app built for MBBS students and NEET PG aspirants. All textbooks, notes, highlights, and quiz records remain privately on the user's device.
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Offline PDF Reader</h2>
+        <p>Fast on-device textbook reading with highlights, straight &amp; wiggly underlines, lightbulb notes, bookmarks, and text search across all 19 MBBS subjects.</p>
+      </div>
+      <div class="card">
+        <h2>Optional Cloud Sync</h2>
+        <p>Users may optionally connect their own Google Drive (<code>drive.file</code> scope) to back up their study progress and personal textbook PDFs — only files created by this app are accessed.</p>
+      </div>
+      <div class="card">
+        <h2>Bring Your Own Key (BYOK)</h2>
+        <p>Zero shared backend server or ads. Users can connect their own AI API key (Gemini, OpenAI, or Anthropic) to generate practice MCQs &amp; IBQs from their own notes.</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>Made by <strong>Dr. Prabhakar Asewar</strong> · MBBS · Goa Medical College</span>
+      <span><a href="./privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="./terms.html">Terms of Service</a></span>
+    </footer>
+  </div>
+</body>
+</html>
