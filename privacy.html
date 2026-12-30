@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NEET PG Studio</title>
+  <style>
+    :root { --bg: #f4f7fc; --surface: #ffffff; --line: #dee6f1; --ink: #0f172a; --muted: #55657d; --brand: #0d847a; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #090f1c; --surface: #10192b; --line: #243450; --ink: #ecf2fa; --muted: #94a6c0; --brand: #2dd4bf; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    a { color: var(--brand); text-decoration: none; font-weight: 600; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 30px 26px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .date { color: var(--muted); font-size: 13px; margin: 0 0 24px; }
+    h2 { font-size: 18px; margin: 24px 0 8px; }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; }
+    code { font-family: ui-monospace, monospace; font-size: 12.5px; color: var(--ink); }
+    .callout { border-left: 3px solid var(--brand); padding: 10px 14px; background: rgba(13, 132, 122, .08); border-radius: 0 10px 10px 0; color: var(--ink); font-size: 14px; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p><a href="./">&larr; Back to NEET PG Studio</a></p>
+    <main class="card">
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective Date: December 30, 2026 · App: NEET PG Studio (Android Standalone &amp; Self-Hosted)</p>
+
+      <p>NEET PG Studio is a local-first educational study app created by <strong>Dr. Prabhakar Asewar</strong> (MBBS, Goa Medical College). We do <strong>not</strong> operate a central tracking server, run advertisements, or sell or share user data.</p>
+
+      <h2>1. Data Stored on Your Device</h2>
+      <ul>
+        <li>PDF textbooks you import, generated MCQs, highlights, underlines, notes, bookmarks, reading progress, and quiz scores are stored locally in your device's private SQLite database and app storage.</li>
+        <li>Any AI API keys or OAuth tokens you configure are stored solely on your device and are excluded from exported JSON backups and cloud sync files.</li>
+      </ul>
+
+      <h2>2. Google Drive Access &amp; Limited Use</h2>
+      <p>If you choose to connect Google Drive (optional), NEET PG Studio requests only the narrow, non-sensitive <code>https://www.googleapis.com/auth/drive.file</code> scope using OAuth 2.0 PKCE.</p>
+      <ul>
+        <li>This allows the app to access <strong>only</strong> files and folders created by NEET PG Studio itself (inside your own Drive's <code>NEET PG Studio</code> folder): specifically <code>neetpg-studio-sync.json</code> and any PDF books you explicitly choose to upload.</li>
+        <li>The app never reads, lists, modifies, or deletes any other files in your Google Drive, and never accesses your Gmail, Contacts, or Calendar.</li>
+        <li>Your Google account email address is displayed only inside your device's Settings screen so you can see which Drive account is connected.</li>
+      </ul>
+      <div class="callout">
+        NEET PG Studio's use and transfer of information received from Google APIs to any other app will adhere to the <strong>Google API Services User Data Policy</strong>, including the Limited Use requirements.
+      </div>
+
+      <h2>3. Optional AI Providers (BYOK)</h2>
+      <p>When you explicitly tap <em>Generate MCQs</em>, short excerpts (or page image snapshots for IBQs) from your selected textbook are sent directly from your device to the AI provider whose API key you entered (such as Google Gemini, OpenAI, or Anthropic). No data is routed through the developer.</p>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li>You may disconnect Google Drive anytime inside <strong>Settings &rarr; Cloud Storage &amp; Sync</strong>, which clears the stored tokens from your device.</li>
+        <li>You can also revoke access at any time from your Google Account at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+        <li>Uninstalling NEET PG Studio permanently deletes all local app data. Files you backed up inside your personal Google Drive remain under your control until you delete them.</li>
+      </ul>
+
+      <h2>5. Contact</h2>
+      <p>For questions about this Privacy Policy, please contact the developer listed on the Google OAuth consent screen for <strong>NEET PG Studio</strong>.</p>
+    </main>
+  </div>
+</body>
+</html>
